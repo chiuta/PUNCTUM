@@ -3,7 +3,7 @@
   "slug": "punctum",
   "name": "PUNCTUM — atlas al terapiilor prin puncte",
   "version": "2.6.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "",
   "egress": [],
   "permissions": [
@@ -16,8 +16,8 @@
     "acupunctura",
     "punctum"
   ],
-  "sizeBytes": 5423211,
-  "sha256": "74f549181531b27ceafc85c3f64fa6afa1454e0b4c1e8ed1fb6e57ad3dd734a9",
+  "sizeBytes": 5423271,
+  "sha256": "966dbeda1f1f3a74fc034e3dbaec9ddb9a17c58861f4ac7a05ddfae829af6c26",
   "csp": {
     "present": true,
     "directives": {
@@ -28,7 +28,8 @@
       "manifest-src": "'self'",
       "worker-src": "'self'",
       "base-uri": "'none'",
-      "form-action": "'none'"
+      "form-action": "'none'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
