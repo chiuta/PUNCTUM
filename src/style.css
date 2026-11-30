@@ -51,6 +51,8 @@ svg text{font-family:inherit}
 .skip{position:absolute;left:-999px;top:0;background:var(--acc);color:var(--onacc);padding:.5rem 1rem;z-index:99}.skip:focus{left:0}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 #main:focus{outline:none}
+/* antet Ce este / Ce nu este / Ce spun dovezile */
+.ced{margin:1rem 0;padding:.7rem 1rem;border:1px solid rgba(127,127,127,.6);border-left-width:4px;border-radius:6px;background:rgba(127,127,127,.08);color:inherit;font-size:.95em;line-height:1.5;text-align:left}.ced>div{display:none}.ced p{margin:.35rem 0}html[lang^="ro"] .ced>div[lang="ro"],html[lang^="en"] .ced>div[lang="en"],html[lang^="fr"] .ced>div[lang="fr"],html[lang^="it"] .ced>div[lang="it"],html[lang^="es"] .ced>div[lang="es"],html[lang^="pt"] .ced>div[lang="pt"],html[lang^="de"] .ced>div[lang="de"],html[lang^="hu"] .ced>div[lang="hu"]{display:block}html:not([lang^="ro"]):not([lang^="en"]):not([lang^="fr"]):not([lang^="it"]):not([lang^="es"]):not([lang^="pt"]):not([lang^="de"]):not([lang^="hu"]) .ced>div[lang="en"],html:not([lang]) .ced>div[lang="en"]{display:block}@media print{.ced{break-inside:avoid}}
 @media print{header,nav,footer,.bar,.skip,.ib,#modal{display:none!important}body{background:#fff!important;color:#000!important}details{display:block}details>*{display:block!important}a{color:#000;text-decoration:none}.card,.warn{break-inside:avoid;border:1px solid #999}}
 @media(forced-colors:active){.badge{border:1px solid}}
 

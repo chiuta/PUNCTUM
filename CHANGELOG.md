@@ -1,5 +1,11 @@
 # PUNCTUM — jurnal de versiuni
 
+## 2.6.4 — 2026-11-29
+
+- Nou: antet „Ce este / Ce nu este / Ce spun dovezile” la începutul conținutului, în 8 limbi (text static ales prin `html[lang]`; fără logică JavaScript nouă). Nu schimbă nivelul de dovezi: reia, pe scurt, ce afirmă deja aplicația. Traducerile fr/it/es/pt/de/hu: traducere automată, nerevizuită de un vorbitor nativ.
+- Test static nou: `tests/antet.test.mjs` (verifică `index.html`). Verificat: axe-core pe antet (ro/en/hu, 360 și 1366 px, temă luminoasă și întunecată): 0 violări; fără depășire orizontală la 390 px.
+- Antetul este marcaj static în pagina de start (`src/js/10_views.js`, `src/style.css`, apoi în `index.html`); `punctum.html` rămâne copie identică cu `index.html`. Conținutul atlasului (puncte, variante, nivelul de dovezi) nu s-a modificat.
+
 ## 2.6.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
