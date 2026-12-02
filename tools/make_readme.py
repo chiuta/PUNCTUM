@@ -2,7 +2,7 @@
 # Generează LICENSE și README.<lang>.md (+ README.md = en). Rulează: python3 tools/make_readme.py <versiune> <data>
 import sys
 ver=sys.argv[1] if len(sys.argv)>1 else '2.0'; date=sys.argv[2] if len(sys.argv)>2 else '2026-11-04'
-open('LICENSE','w').write('''MIT License
+open('LICENSE','w').write('''Apache-2.0 License
 
 Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio)
 
@@ -37,7 +37,7 @@ L={
  ev='Aplicația este **educațională** și nu înlocuiește diagnosticul sau tratamentul medical. Nivelul dovezilor este afișat onest (de la „moderate” la „fără dovezi”); controversatele sunt marcate ca atare. Localizările punctelor urmează standardul OMS 2008 (WPRO), dar textul OMS integral nu a putut fi consultat pentru toate meridianele; starea fiecărui punct este vizibilă în aplicație, iar pagina **Referințe** o rezumă. Vezi `research/` pentru auditul complet și afirmațiile rămase neconfirmate.',
  use_h='Utilizare',use='Deschide `dist/punctum.html` (sau `dist/pwa/` servit prin HTTPS pentru instalare ca aplicație). Progresul (curs, flashcarduri, rutine) se salvează local în browser.',
  dev_h='Dezvoltare',dev='Sursa este modulară în `src/`; `python3 build.py` asamblează fișierul unic. Teste: `NODE_PATH=/opt/npm-tools/node_modules node tests/run.js dist/punctum.html` (vizualizări, integritate date, limbi, monkey test), `tests/a11y.js`, `tests/i18n_cov.js`. PWA: `node tools/make_pwa.js <versiune>`.',
- lic_h='Licență și sprijin',lic='Licență MIT · © 2026 Alexandru-Ionuț Chiuță (Alexio). Dacă îți place, poți susține proiectul: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).'),
+ lic_h='Licență și sprijin',lic='Licență Apache-2.0 · © 2026 Alexandru-Ionuț Chiuță (Alexio). Dacă îți place, poți susține proiectul: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).'),
 'en':dict(name='English',tag='atlas of point-based therapies: acupuncture, acupressure, moxibustion, cupping, auricular therapy, reflexology and more',
  ver='Version',upd='Last updated',
  what='PUNCTUM is a **single-file HTML app** that works **offline** — no account, no tracking, no servers. Open `punctum.html` in any browser.',
@@ -47,7 +47,7 @@ L={
  ev='This app is **educational** and does not replace medical diagnosis or treatment. Evidence levels are shown honestly (from “moderate” to “no evidence”); controversial practices are labelled as such. Point locations follow the 2008 WHO WPRO standard, but the full WHO text could not be consulted for every meridian; each point’s status is shown in the app and summarised on the **References** page. See `research/` for the full audit and the claims that remain unconfirmed.',
  use_h='Usage',use='Open `dist/punctum.html` (or serve `dist/pwa/` over HTTPS to install it as an app). Progress (course, flashcards, routines) is saved locally in your browser.',
  dev_h='Development',dev='Modular source in `src/`; `python3 build.py` assembles the single file. Tests: `NODE_PATH=/opt/npm-tools/node_modules node tests/run.js dist/punctum.html` (views, data integrity, languages, monkey test), `tests/a11y.js`, `tests/i18n_cov.js`. PWA: `node tools/make_pwa.js <version>`.',
- lic_h='License and support',lic='MIT License · © 2026 Alexandru-Ionuț Chiuță (Alexio). If you like it, you can support the project: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).'),
+ lic_h='License and support',lic='Apache-2.0 License · © 2026 Alexandru-Ionuț Chiuță (Alexio). If you like it, you can support the project: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).'),
 'fr':dict(name='Français',tag="atlas des thérapies par points : acupuncture, acupression, moxibustion, ventouses, auriculothérapie, réflexologie et plus",
  ver='Version',upd='Dernière mise à jour',
  what="PUNCTUM est une application **HTML en un seul fichier**, qui fonctionne **hors ligne** — sans compte, sans suivi, sans serveur. Ouvrez `punctum.html` dans n'importe quel navigateur.",
@@ -57,7 +57,7 @@ L={
  ev="L'application est **éducative** et ne remplace ni diagnostic ni traitement médical. Les niveaux de preuve sont affichés honnêtement (de « modérés » à « aucune preuve ») ; les pratiques controversées sont signalées comme telles. Les localisations suivent la norme OMS WPRO 2008, mais le texte complet de l'OMS n'a pas pu être consulté pour tous les méridiens ; le statut de chaque point est visible dans l'application et résumé dans la page **Références**. Voir `research/` pour l'audit complet et les affirmations non confirmées.",
  use_h='Utilisation',use="Ouvrez `dist/punctum.html` (ou servez `dist/pwa/` en HTTPS pour l'installer comme application). La progression (cours, cartes, routines) est enregistrée localement dans le navigateur.",
  dev_h='Développement',dev="Source modulaire dans `src/` ; `python3 build.py` assemble le fichier unique. Tests : `NODE_PATH=/opt/npm-tools/node_modules node tests/run.js dist/punctum.html`, `tests/a11y.js`, `tests/i18n_cov.js`. PWA : `node tools/make_pwa.js <version>`.",
- lic_h='Licence et soutien',lic="Licence MIT · © 2026 Alexandru-Ionuț Chiuță (Alexio). Pour soutenir le projet : [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)."),
+ lic_h='Licence et soutien',lic="Licence Apache-2.0 · © 2026 Alexandru-Ionuț Chiuță (Alexio). Pour soutenir le projet : [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)."),
 'it':dict(name='Italiano',tag="atlante delle terapie a punti: agopuntura, agopressione, moxibustione, coppettazione, auricoloterapia, riflessologia e altro",
  ver='Versione',upd='Ultimo aggiornamento',
  what="PUNCTUM è un'app **HTML in un unico file** che funziona **offline** — senza account, senza tracciamento, senza server. Apri `punctum.html` in qualsiasi browser.",
@@ -67,7 +67,7 @@ L={
  ev="L'app è **educativa** e non sostituisce diagnosi o trattamento medico. I livelli di evidenza sono mostrati con onestà (da «moderati» a «nessuna evidenza»); le pratiche controverse sono indicate come tali. Le localizzazioni seguono lo standard OMS WPRO 2008, ma il testo OMS completo non è stato consultabile per tutti i meridiani; lo stato di ogni punto è visibile nell'app e riassunto nella pagina **Riferimenti**. Vedi `research/` per l'audit completo e le affermazioni non confermate.",
  use_h='Uso',use="Apri `dist/punctum.html` (oppure servi `dist/pwa/` via HTTPS per installarla come app). I progressi (corso, flashcard, routine) sono salvati localmente nel browser.",
  dev_h='Sviluppo',dev="Sorgente modulare in `src/`; `python3 build.py` assembla il file unico. Test: `NODE_PATH=/opt/npm-tools/node_modules node tests/run.js dist/punctum.html`, `tests/a11y.js`, `tests/i18n_cov.js`. PWA: `node tools/make_pwa.js <versione>`.",
- lic_h='Licenza e sostegno',lic="Licenza MIT · © 2026 Alexandru-Ionuț Chiuță (Alexio). Per sostenere il progetto: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)."),
+ lic_h='Licenza e sostegno',lic="Licenza Apache-2.0 · © 2026 Alexandru-Ionuț Chiuță (Alexio). Per sostenere il progetto: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)."),
 'es':dict(name='Español',tag="atlas de terapias por puntos: acupuntura, acupresión, moxibustión, ventosas, auriculoterapia, reflexología y más",
  ver='Versión',upd='Última actualización',
  what="PUNCTUM es una aplicación **HTML de un solo archivo** que funciona **sin conexión** — sin cuenta, sin rastreo, sin servidores. Abre `punctum.html` en cualquier navegador.",
@@ -77,7 +77,7 @@ L={
  ev="La aplicación es **educativa** y no sustituye el diagnóstico ni el tratamiento médico. Los niveles de evidencia se muestran con honestidad (de «moderada» a «sin evidencia»); las prácticas controvertidas se señalan como tales. Las localizaciones siguen el estándar OMS WPRO 2008, pero no se pudo consultar el texto completo de la OMS para todos los meridianos; el estado de cada punto es visible en la app y se resume en la página **Referencias**. Consulta `research/` para la auditoría completa y las afirmaciones no confirmadas.",
  use_h='Uso',use="Abre `dist/punctum.html` (o sirve `dist/pwa/` por HTTPS para instalarla como app). El progreso (curso, tarjetas, rutinas) se guarda localmente en el navegador.",
  dev_h='Desarrollo',dev="Código modular en `src/`; `python3 build.py` ensambla el archivo único. Pruebas: `NODE_PATH=/opt/npm-tools/node_modules node tests/run.js dist/punctum.html`, `tests/a11y.js`, `tests/i18n_cov.js`. PWA: `node tools/make_pwa.js <versión>`.",
- lic_h='Licencia y apoyo',lic="Licencia MIT · © 2026 Alexandru-Ionuț Chiuță (Alexio). Para apoyar el proyecto: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)."),
+ lic_h='Licencia y apoyo',lic="Licencia Apache-2.0 · © 2026 Alexandru-Ionuț Chiuță (Alexio). Para apoyar el proyecto: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)."),
 'pt':dict(name='Português',tag="atlas das terapias por pontos: acupuntura, acupressão, moxabustão, ventosas, auriculoterapia, reflexologia e mais",
  ver='Versão',upd='Última atualização',
  what="O PUNCTUM é uma aplicação **HTML de ficheiro único** que funciona **offline** — sem conta, sem rastreio, sem servidores. Abra `punctum.html` em qualquer navegador.",
@@ -87,7 +87,7 @@ L={
  ev="A aplicação é **educativa** e não substitui o diagnóstico nem o tratamento médico. Os níveis de evidência são apresentados com honestidade (de «moderada» a «sem evidência»); as práticas controversas são assinaladas como tal. As localizações seguem a norma OMS WPRO 2008, mas o texto completo da OMS não pôde ser consultado para todos os meridianos; o estado de cada ponto é visível na app e resumido na página **Referências**. Consulte `research/` para a auditoria completa e as afirmações por confirmar.",
  use_h='Utilização',use="Abra `dist/punctum.html` (ou sirva `dist/pwa/` por HTTPS para a instalar como app). O progresso (curso, flashcards, rotinas) é guardado localmente no navegador.",
  dev_h='Desenvolvimento',dev="Código modular em `src/`; `python3 build.py` monta o ficheiro único. Testes: `NODE_PATH=/opt/npm-tools/node_modules node tests/run.js dist/punctum.html`, `tests/a11y.js`, `tests/i18n_cov.js`. PWA: `node tools/make_pwa.js <versão>`.",
- lic_h='Licença e apoio',lic="Licença MIT · © 2026 Alexandru-Ionuț Chiuță (Alexio). Para apoiar o projeto: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)."),
+ lic_h='Licença e apoio',lic="Licença Apache-2.0 · © 2026 Alexandru-Ionuț Chiuță (Alexio). Para apoiar o projeto: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)."),
 'de':dict(name='Deutsch',tag="Atlas punktbasierter Therapien: Akupunktur, Akupressur, Moxibustion, Schröpfen, Ohrakupunktur, Reflexzonentherapie und mehr",
  ver='Version',upd='Zuletzt aktualisiert',
  what="PUNCTUM ist eine **Ein-Datei-HTML-App**, die **offline** funktioniert — ohne Konto, ohne Tracking, ohne Server. Öffnen Sie `punctum.html` in einem beliebigen Browser.",
@@ -97,7 +97,7 @@ L={
  ev="Die App ist **lehrend** und ersetzt keine ärztliche Diagnose oder Behandlung. Evidenzstufen werden ehrlich angezeigt (von „moderat“ bis „keine Evidenz“); umstrittene Verfahren sind als solche gekennzeichnet. Die Lokalisationen folgen dem WHO-WPRO-Standard von 2008, der vollständige WHO-Text war jedoch nicht für alle Meridiane einsehbar; der Status jedes Punktes ist in der App sichtbar und auf der Seite **Quellen** zusammengefasst. Details zum Audit und zu unbestätigten Aussagen in `research/`.",
  use_h='Nutzung',use="Öffnen Sie `dist/punctum.html` (oder stellen Sie `dist/pwa/` per HTTPS bereit, um sie als App zu installieren). Fortschritte (Kurs, Karteikarten, Routinen) werden lokal im Browser gespeichert.",
  dev_h='Entwicklung',dev="Modularer Quellcode in `src/`; `python3 build.py` erzeugt die Einzeldatei. Tests: `NODE_PATH=/opt/npm-tools/node_modules node tests/run.js dist/punctum.html`, `tests/a11y.js`, `tests/i18n_cov.js`. PWA: `node tools/make_pwa.js <Version>`.",
- lic_h='Lizenz und Unterstützung',lic="MIT-Lizenz · © 2026 Alexandru-Ionuț Chiuță (Alexio). Zur Unterstützung des Projekts: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)."),
+ lic_h='Lizenz und Unterstützung',lic="Apache-2.0-Lizenz · © 2026 Alexandru-Ionuț Chiuță (Alexio). Zur Unterstützung des Projekts: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)."),
 'hu':dict(name='Magyar',tag="pontalapú terápiák atlasza: akupunktúra, akupresszúra, moxa, köpölyözés, fülakupunktúra, reflexológia és más",
  ver='Verzió',upd='Utolsó frissítés',
  what="A PUNCTUM egy **egyetlen HTML-fájlból álló alkalmazás**, amely **offline** működik — fiók, nyomkövetés és szerver nélkül. Nyisd meg a `punctum.html` fájlt bármely böngészőben.",
@@ -107,7 +107,7 @@ L={
  ev="Az alkalmazás **oktatási célú**, nem helyettesíti az orvosi diagnózist vagy kezelést. A bizonyítékszintek őszintén jelennek meg („mérsékelt”-től a „nincs bizonyíték”-ig); a vitatott gyakorlatok megjelölve szerepelnek. A pontok helye a 2008-as WHO WPRO szabványt követi, de a teljes WHO-szöveg nem minden meridiánnál volt elérhető; minden pont állapota látható az appban, és a **Források** oldal összegzi. A teljes auditot és a meg nem erősített állításokat lásd a `research/` mappában.",
  use_h='Használat',use="Nyisd meg a `dist/punctum.html` fájlt (vagy szolgáltasd a `dist/pwa/` mappát HTTPS-en az alkalmazásként való telepítéshez). A haladás (tanfolyam, szókártyák, rutinok) helyben, a böngészőben mentődik.",
  dev_h='Fejlesztés',dev="Moduláris forrás a `src/` mappában; a `python3 build.py` állítja össze az egyetlen fájlt. Tesztek: `NODE_PATH=/opt/npm-tools/node_modules node tests/run.js dist/punctum.html`, `tests/a11y.js`, `tests/i18n_cov.js`. PWA: `node tools/make_pwa.js <verzió>`.",
- lic_h='Licenc és támogatás',lic="MIT licenc · © 2026 Alexandru-Ionuț Chiuță (Alexio). A projekt támogatásához: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)."),
+ lic_h='Licenc és támogatás',lic="Apache-2.0 licenc · © 2026 Alexandru-Ionuț Chiuță (Alexio). A projekt támogatásához: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings)."),
 }
 order=['ro','en','fr','it','es','pt','de','hu']
 nav=' · '.join(f'[{L[k]["name"]}](README.{k}.md)' for k in order)
