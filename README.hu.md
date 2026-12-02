@@ -34,4 +34,4 @@ Moduláris forrás a `src/` mappában; a `python3 build.py` állítja össze az 
 
 ## Licenc és támogatás
 
-MIT licenc · © 2026 Alexandru-Ionuț Chiuță (Alexio). A projekt támogatásához: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).
+Apache-2.0 licenc · © 2026 Alexandru-Ionuț Chiuță (Alexio). A projekt támogatásához: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).

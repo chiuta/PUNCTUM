@@ -34,4 +34,4 @@ Modularer Quellcode in `src/`; `python3 build.py` erzeugt die Einzeldatei. Tests
 
 ## Lizenz und Unterstützung
 
-MIT-Lizenz · © 2026 Alexandru-Ionuț Chiuță (Alexio). Zur Unterstützung des Projekts: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).
+Apache-2.0-Lizenz · © 2026 Alexandru-Ionuț Chiuță (Alexio). Zur Unterstützung des Projekts: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).

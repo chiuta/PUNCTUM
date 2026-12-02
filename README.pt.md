@@ -34,4 +34,4 @@ Código modular em `src/`; `python3 build.py` monta o ficheiro único. Testes: `
 
 ## Licença e apoio
 
-Licença MIT · © 2026 Alexandru-Ionuț Chiuță (Alexio). Para apoiar o projeto: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).
+Licença Apache-2.0 · © 2026 Alexandru-Ionuț Chiuță (Alexio). Para apoiar o projeto: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).

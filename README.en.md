@@ -34,4 +34,4 @@ Modular source in `src/`; `python3 build.py` assembles the single file. Tests: `
 
 ## License and support
 
-MIT License · © 2026 Alexandru-Ionuț Chiuță (Alexio). If you like it, you can support the project: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).
+Apache License 2.0 · © 2026 Alexandru-Ionuț Chiuță (Alexio). If you like it, you can support the project: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).

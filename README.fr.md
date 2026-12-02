@@ -34,4 +34,4 @@ Source modulaire dans `src/` ; `python3 build.py` assemble le fichier unique. Te
 
 ## Licence et soutien
 
-Licence MIT · © 2026 Alexandru-Ionuț Chiuță (Alexio). Pour soutenir le projet : [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).
+Licence Apache-2.0 · © 2026 Alexandru-Ionuț Chiuță (Alexio). Pour soutenir le projet : [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).

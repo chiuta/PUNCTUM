@@ -34,4 +34,4 @@ Sorgente modulare in `src/`; `python3 build.py` assembla il file unico. Test: `N
 
 ## Licenza e sostegno
 
-Licenza MIT · © 2026 Alexandru-Ionuț Chiuță (Alexio). Per sostenere il progetto: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).
+Licenza Apache-2.0 · © 2026 Alexandru-Ionuț Chiuță (Alexio). Per sostenere il progetto: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).

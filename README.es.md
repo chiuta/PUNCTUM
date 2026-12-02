@@ -34,4 +34,4 @@ Código modular en `src/`; `python3 build.py` ensambla el archivo único. Prueba
 
 ## Licencia y apoyo
 
-Licencia MIT · © 2026 Alexandru-Ionuț Chiuță (Alexio). Para apoyar el proyecto: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).
+Licencia Apache-2.0 · © 2026 Alexandru-Ionuț Chiuță (Alexio). Para apoyar el proyecto: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).

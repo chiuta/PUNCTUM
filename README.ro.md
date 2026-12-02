@@ -34,4 +34,4 @@ Sursa este modulară în `src/`; `python3 build.py` asamblează fișierul unic. 
 
 ## Licență și sprijin
 
-Licență MIT · © 2026 Alexandru-Ionuț Chiuță (Alexio). Dacă îți place, poți susține proiectul: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).
+Licență Apache-2.0 · © 2026 Alexandru-Ionuț Chiuță (Alexio). Dacă îți place, poți susține proiectul: [Buy Me a Coffee](https://buymeacoffee.com/echo.of.the.strings).
