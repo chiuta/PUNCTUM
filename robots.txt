@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://punctum.chiuta.ro/sitemap.xml

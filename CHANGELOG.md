@@ -1,5 +1,9 @@
 # PUNCTUM — jurnal de versiuni
 
+## 2.6.5 — 2026-12-13
+
+SEO: descriere a paginii (lipsea), adresă canonică, Open Graph și Twitter, JSON-LD, robots.txt și sitemap.xml; copia pentru descărcare punctum.html este din nou identică cu index.html (rămăsese pe kitul 1.8.1).
+
 ## 2.6.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.

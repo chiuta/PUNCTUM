@@ -2,9 +2,9 @@
   "schema": 1,
   "slug": "punctum",
   "name": "PUNCTUM — atlas al terapiilor prin puncte",
-  "version": "2.6.4",
-  "updated": "2026-11-30",
-  "description": "",
+  "version": "2.6.5",
+  "updated": "2026-12-13",
+  "description": "PUNCTUM: atlas educativ offline de presopunctură și terapii prin puncte, cu rutine de auto-îngrijire, sesiuni ghidate și dovezi. Nu înlocuiește medicul.",
   "egress": [],
   "permissions": [
     "speechSynthesis",
@@ -16,8 +16,8 @@
     "acupunctura",
     "punctum"
   ],
-  "sizeBytes": 5445151,
-  "sha256": "3c200e9b376f206ef2e6a35bc7c4c8f66dafcb0788de25754a9e3d61ba01e430",
+  "sizeBytes": 5447198,
+  "sha256": "7db2185f2f397344528c7a43dfbf56b801cf71a18b4378d39c0c5bd405a21950",
   "csp": {
     "present": true,
     "directives": {
