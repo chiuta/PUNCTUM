@@ -1,5 +1,9 @@
 # PUNCTUM — jurnal de versiuni
 
+## Neversionat — 2026-12-13 (remedieri P0)
+
+- «Unde te doare?»: triaj vizibil de semne de alarmă (112 / cameră de gardă) pus ÎNAINTE de zonă; rutinele apar doar după confirmarea „Niciunul dintre aceste semne nu se aplică” (cod nou, pe ramura p0/triaj-durere; netestat în browser dincolo de pornire fără erori). Traduceri în 7 limbi; src/ și index.html/punctum.html modificate în paralel (fără rulare build.py), hash-uri recalculate.
+
 ## 2.6.5 — 2026-12-13
 
 SEO: descriere a paginii (lipsea), adresă canonică, Open Graph și Twitter, JSON-LD, robots.txt și sitemap.xml; copia pentru descărcare punctum.html este din nou identică cu index.html (rămăsese pe kitul 1.8.1).

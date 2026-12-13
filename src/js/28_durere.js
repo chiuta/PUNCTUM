@@ -12,11 +12,12 @@ const DZ=[
  {id:'general',n:'General: oboseală, somn, stres',e:'😴',prot:['Oboseală & energie','Insomnie & agitație','Stres & anxietate'],reg:['intreg'],pr:[]}];
 const DS=['Încordare musculară','Înțepenire','Durere surdă','Durere ascuțită sau înjunghiere','Arsură sau furnicături','Oboseală sau greutate','Slăbiciune sau amorțeală'];
 const DD=['Începută azi sau ieri','De câteva zile','De peste 3 săptămâni','Revine des'];
-const DR={z:'',s:'',d:'',red:RED.map(()=>false)};
+const DOK="Niciunul dintre aceste semne nu se aplică în cazul meu";
+const DR={z:'',s:'',d:'',ok:'',red:RED.map(()=>false)};
 const ZALERT={cap:'Durere de cap nouă, apărută brusc sau după 50 de ani, cu sensibilitate la tâmple sau scalp, durere la mestecat ori tulburări de vedere: cere evaluare medicală în aceeași zi; dacă e „cea mai puternică din viața ta”, sună la 112.',abdomen:'Durere abdominală nouă, puternică sau care se agravează, cu febră, vărsături, abdomen dur ori sânge în scaun: nu masa, mergi la urgențe. În sarcină, orice durere abdominală sau sângerare cere evaluare imediată.',picioare:'Durere sau crampă nouă la o gambă, cu umflare, căldură sau roșeață pe o singură parte: nu masa piciorul și mergi la urgențe în aceeași zi.',lombar:'Durere lombară cu amorțeală între picioare, slăbiciune la unul sau ambele picioare ori probleme noi cu urinarea sau scaunul: sună la 112 sau mergi imediat la camera de gardă.',ceafa:'Durere de ceafă cu febră și înțepenire, după traumatism sau cu slăbiciune într-un braț: urgență, nu acupresură.','spate-sup':'Durere între omoplați sau în piept, cu lipsă de aer, transpirații sau iradiere în braț/maxilar: sună la 112.'};
 const ZHIDE=['cap','abdomen','picioare','lombar'];
 function drSet(k,v){DR[k]=v;const y=window.scrollY;render();window.scrollTo(0,y)}
-function drRed(i,v){DR.red[i]=v;const y=window.scrollY;render();window.scrollTo(0,y)}
+function drRed(i,v){DR.red[i]=v;if(v)DR.ok='';const y=window.scrollY;render();window.scrollTo(0,y)}
 function protIdx(pref){return PROT.findIndex(p=>p.t.startsWith(pref))}
 function vDurere(){
   const z=DZ.find(x=>x.id===DR.z);const red=DR.red.some(Boolean);
@@ -25,6 +26,7 @@ function vDurere(){
   const chip=(arr,k,cur)=>arr.map(t=>`<button class="b ${cur===t?'':'alt'}" data-h-click="128" data-a-128-0="${k}" data-v="${esc(t)}" aria-pressed="${cur===t}">${esc(t)}</button>`).join('');
   let out='';
   if(red)out=`<div class="warn" role="alert">${redAlarm(DR.red.map((v,i)=>v?i:-1).filter(i=>i>=0))}</div>`;
+  else if(z&&DR.ok!==DOK){out=`<div class="warn" role="note">Confirmă mai întâi, mai sus, că niciunul dintre semnele de alarmă nu se aplică. Până atunci nu afișăm nicio rutină.</div>`}
   else if(z){
     const notes=[];
     if(sharp)notes.push('Durerea ascuțită, arsura sau furnicăturile pot indica o problemă a nervilor sau a articulațiilor. Evită presiunea pe zonă și cere un consult.');
@@ -41,12 +43,14 @@ function vDurere(){
     ${!pr.length&&!sm.length&&!sq.length?`<p class="mut">${esc(T().noRes)}</p>`:''}`}`;
   }
   return `<h1>Unde te doare?</h1>${disc()}
+  <div class="warn" role="alert">Înainte de orice ghidare: dacă ai durere sau strângere în piept, lipsă de aer, slăbiciune bruscă pe o parte a corpului, vorbire încurcată, durere de cap ca o lovitură, febră cu ceafă înțepenită, o sângerare importantă sau gânduri de a-ți face rău, sună la 112 sau mergi la camera de gardă. Această pagină nu poate stabili dacă ai nevoie de ajutor medical; la orice îndoială, vorbește cu un medic.</div>
+  <h2>Semne de alarmă</h2><p class="mut">Bifează dacă ai oricare dintre ele.</p>
+  ${RED.map((t,i)=>`<label class="mut" style="display:flex;gap:.5rem;align-items:flex-start;margin:.3rem 0"><input type="checkbox" style="flex:none;min-width:0;width:auto;margin-top:.25rem" ${DR.red[i]?'checked':''} data-h-change="130" data-a-130-0="${i}"> <span>${esc(t)}</span></label>`).join('')}
+  ${red?'':`<div class="bar">${chip([DOK],'ok',DR.ok)}</div>`}
   <p>Alege zona, apoi cum se simte. Primești rutine blânde potrivite și semnele de alarmă. Nu este un diagnostic.</p>
   <h2>1. Zona</h2><div class="bar">${DZ.map(x=>`<button class="b ${DR.z===x.id?'':'alt'}" data-h-click="129" data-a-129-0="${x.id}" aria-pressed="${DR.z===x.id}">${x.e} ${esc(x.n)}</button>`).join('')}</div>
   <h2>2. Cum se simte</h2><div class="bar">${chip(DS,'s',DR.s)}</div>
   <h2>3. De cât timp</h2><div class="bar">${chip(DD,'d',DR.d)}</div>
-  <h2>4. Semne de alarmă</h2><p class="mut">Bifează dacă ai oricare dintre ele.</p>
-  ${RED.map((t,i)=>`<label class="mut" style="display:flex;gap:.5rem;align-items:flex-start;margin:.3rem 0"><input type="checkbox" style="flex:none;min-width:0;width:auto;margin-top:.25rem" ${DR.red[i]?'checked':''} data-h-change="130" data-a-130-0="${i}"> <span>${esc(t)}</span></label>`).join('')}
   ${out}`;
 }
 regView('durere',vDurere,{ro:'Unde te doare?',en:'Where does it hurt?',fr:'Où avez-vous mal ?',it:'Dove senti dolore?',es:'¿Dónde te duele?',pt:'Onde dói?',de:'Wo tut es weh?',hu:'Hol fáj?'},{after:'acu'});
