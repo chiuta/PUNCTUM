@@ -16,8 +16,8 @@
     "acupunctura",
     "punctum"
   ],
-  "sizeBytes": 5447198,
-  "sha256": "7db2185f2f397344528c7a43dfbf56b801cf71a18b4378d39c0c5bd405a21950",
+  "sizeBytes": 5447488,
+  "sha256": "9671de2969ec49cc674082c251bd5eeb8ef8449ead57f7dc3b79007a328af118",
   "csp": {
     "present": true,
     "directives": {
@@ -65,7 +65,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",

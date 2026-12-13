@@ -118,8 +118,8 @@ function vPts(){
   <div class="bar"><input id="pq" placeholder="Filtrează (cod, nume, simptom)…" value="${esc(PF.q)}" data-h-input="5">
    <select id="pm" data-h-change="6"><option value="">Toate meridianele</option>${MER.map(m=>`<option value="${m.c}" ${PF.m===m.c?'selected':''}>${m.c} — ${esc(m.n)}</option>`).join('')}<option value="EX" ${PF.m==='EX'?'selected':''}>EX — Puncte extra</option></select>
    <select id="pr" data-h-change="7"><option value="">Toate zonele</option>${Object.keys(REG).map(k=>`<option value="${k}" ${PF.r===k?'selected':''}>${REG[k]}</option>`).join('')}</select>
-   <button class="b alt" data-h-click="8" style="${PF.fav?'outline:2px solid var(--gold)':''}">★ Favorite</button>
-   <span class="mut" id="pcount" style="align-self:center"></span></div>
+   <button class="b alt" data-h-click="8" aria-pressed="${PF.fav?'true':'false'}" style="${PF.fav?'outline:2px solid var(--gold)':''}">★ Favorite</button>
+   <span class="mut" id="pcount" role="status" style="align-self:center"></span></div>
   <div class="grid" id="plist"></div>
   <p class="mut">Descrierile urmează convențiile standard OMS; locațiile exacte variază individual. Indicațiile sunt cele tradiționale, nu promisiuni terapeutice. Marcajul ⚠ indică precauții.</p>`;
 }
@@ -273,7 +273,7 @@ function vTech(){
   <div class="bar"><input id="vq" placeholder="Caută o variantă, o zonă, un simptom…" value="${esc(TF.q)}" data-h-input="20">
    <select data-h-change="21"><option value="cat" ${TF.sort==='cat'?'selected':''}>Grupat pe categorii</option><option value="name" ${TF.sort==='name'?'selected':''}>Alfabetic</option><option value="risk" ${TF.sort==='risk'?'selected':''}>Risc crescător</option><option value="ev" ${TF.sort==='ev'?'selected':''}>Dovezi (cele mai bune întâi)</option></select>
    <button class="b alt" data-h-click="22">${TF.view==='cards'?'▦ Tabel comparativ':'☰ Fișe'}</button>
-   <span class="mut" id="vcount" style="align-self:center"></span></div>
+   <span class="mut" id="vcount" role="status" style="align-self:center"></span></div>
   <div class="bar" id="vchips">
    <button class="b ${!TF.cat?'':'alt'}" data-h-click="23">Toate</button>
    ${Object.keys(CATN).filter(k=>cnt[k]).map(k=>`<button class="b ${TF.cat===k?'':'alt'}" data-h-click="24" data-a-24-0="${k}">${esc(CATN[k].split(' (')[0])} (${cnt[k]||0})</button>`).join('')}</div>

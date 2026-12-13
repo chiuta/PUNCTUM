@@ -1,5 +1,9 @@
 # PUNCTUM — jurnal de versiuni
 
+## Nereleasat — 2026-12
+
+Accesibilitate: contoarele de rezultate (puncte, variante, afecțiuni) sunt anunțate de cititoarele de ecran (`role="status"`); butonul «Favorite» expune starea prin `aria-pressed`; titlul paginii urmează vizualizarea curentă (ex. «Puncte — PUNCTUM»). Test nou: `tests/improve.js`.
+
 ## 2.6.5 — 2026-12-13
 
 SEO: descriere a paginii (lipsea), adresă canonică, Open Graph și Twitter, JSON-LD, robots.txt și sitemap.xml; copia pentru descărcare punctum.html este din nou identică cu index.html (rămăsese pe kitul 1.8.1).

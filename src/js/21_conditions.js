@@ -219,7 +219,7 @@ function vCond(){
   <p>${esc(CNU('intro'))}</p><p class="mut">${esc(CNU('contentNote'))}</p>
   ${fav?`<div class="bar"><button class="b" data-h-click="50" data-a-50-0="${esc(fav.id)}">${esc(CNU('rFavStart'))}: ${esc(fav.name)}</button></div>`:''}
   <div class="bar"><input id="cnd-q" type="search" placeholder="${esc(CNU('search'))}" aria-label="${esc(CNU('search'))}" value="${esc(CNF.q)}" data-h-input="59">
-   <span class="mut" id="cnd-count" style="align-self:center"></span></div>
+   <span class="mut" id="cnd-count" role="status" style="align-self:center"></span></div>
   <div class="bar" id="cnd-chips"></div>
   <div class="bar"><label class="mut" style="display:flex;gap:.4rem;align-items:center"><input type="checkbox" style="flex:none;min-width:0;width:auto" ${CNF.noN?'checked':''} data-h-change="60"> ${esc(CNU('noNeedle'))}</label></div>
   <div id="cnd-list"></div>

@@ -8,7 +8,7 @@ const HND={
 5:function(event,a){PF.q=this.value;dbRun('pts',renderPtsList)},
 6:function(event,a){PF.m=this.value;renderPtsList()},
 7:function(event,a){PF.r=this.value;renderPtsList()},
-8:function(event,a){PF.fav=!PF.fav;this.style.outline=PF.fav?'2px solid var(--gold)':'none';renderPtsList()},
+8:function(event,a){PF.fav=!PF.fav;this.style.outline=PF.fav?'2px solid var(--gold)':'none';this.setAttribute('aria-pressed',PF.fav?'true':'false');renderPtsList()},
 9:function(event,a){sesNext(-1)},
 10:function(event,a){sesPause()},
 11:function(event,a){sesNext(1)},
