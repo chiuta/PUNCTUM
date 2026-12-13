@@ -15,7 +15,7 @@ function vHome(){
    ['quiz','?','Quiz','Verifică-ți cunoștințele cu întrebări generate aleatoriu.']];
   return `<div class="hero"><h1>PUNCTUM</h1>
    <p>Atlas educativ offline de presopunctură (acupresură) și terapii prin puncte: puncte, rutine de auto-îngrijire cu presiune blândă, sesiuni ghidate cu cronometru, dovezi și siguranță. Metodele cu ace, moxă, ventuze sau sânge sunt descrise doar informativ, pentru că se fac numai de practicieni calificați.</p><p style="font-size:.9rem;opacity:.9"><b>PUNCTUM</b> (lat. „punct”): numele reunește toate variantele, care au în comun punctul ca unitate de lucru, indiferent dacă îl înțepi, îl apeși, îl încălzești, îl aspiri, îl stimulezi cu lumină sau îl atingi.</p>
-   <p style="font-size:.9rem;opacity:.85">Un singur fișier HTML · fără internet · fără urmărire · licență MIT</p></div>
+   <p style="font-size:.9rem;opacity:.85">Un singur fișier HTML · fără internet · fără urmărire · licență Apache-2.0</p></div>
    ${disc()}
    <h2>Ceasul meridianelor (acum)</h2>
    <div class="clock">${CLOCKO.map((c,i)=>{const m=MER.find(x=>x.c===c);return `<span class="${c===cur?'now':''}">${m.t} · ${esc(m.n.split(' ')[0])}</span>`}).join('')}</div>
