@@ -16,8 +16,8 @@
     "acupunctura",
     "punctum"
   ],
-  "sizeBytes": 5452603,
-  "sha256": "b484d228669a70e13aa087b7ef1f1e5cc330eabb7d6a9da536ade05b713205b3",
+  "sizeBytes": 5482194,
+  "sha256": "880d74a65cacce675e9c337ae889dd3c769d924510a97d021bb7d5c8555515fa",
   "csp": {
     "present": true,
     "directives": {
@@ -61,11 +61,12 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle"
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -76,6 +77,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle"
     ]
   },
@@ -89,5 +91,16 @@
   "storagePrefixes": [
     "punctum",
     "acupunctura"
-  ]
+  ],
+  "quality": {
+    "scores": {
+      "perf": 47,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
