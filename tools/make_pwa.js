@@ -21,8 +21,10 @@ if(!html.includes('rel="manifest"')){
 fs.writeFileSync(out+'/index.html',html);
 fs.writeFileSync(out+'/manifest.webmanifest',JSON.stringify({name:'PUNCTUM — atlas al terapiilor prin puncte',short_name:'PUNCTUM',description:'Acupunctură, presopunctură și terapii conexe: atlas educativ offline.',start_url:'./index.html',scope:'./',display:'standalone',background_color:'#f6f3ec',theme_color:'#2f7d6d',lang:'ro',icons:[{src:'icon-192.png',sizes:'192x192',type:'image/png',purpose:'any'},{src:'icon-512.png',sizes:'512x512',type:'image/png',purpose:'any'},{src:'icon-maskable-512.png',sizes:'512x512',type:'image/png',purpose:'maskable'},{src:'icon.svg',sizes:'any',type:'image/svg+xml'}]},null,2));
 // strategie: stale-while-revalidate (răspuns imediat din cache, actualizare în fundal), doar răspunsuri 200 de pe aceeași origine, fără query în cheie
-fs.writeFileSync(out+'/sw.js',`const V='punctum-${ver}';const FILES=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
-self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting()))});
+fs.writeFileSync(out+'/sw.js',`const V='punctum-${ver}.u1';const FILES=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
+/*fff-upd*/self.addEventListener('message',function(e){if(e.data&&(e.data==='SKIP_WAITING'||e.data.type==='SKIP_WAITING'))self.skipWaiting();});
+self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method==='GET'&&u.origin===self.location.origin&&u.pathname.endsWith('/version.json')){e.stopImmediatePropagation();e.respondWith(fetch(e.request,{cache:'no-store'}));}});
+self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.indexOf('punctum-')===0&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET')return;

@@ -16,13 +16,13 @@
     "acupunctura",
     "punctum"
   ],
-  "sizeBytes": 5483809,
-  "sha256": "45c4637a45bbfbd1c416e4edb2417d132d70fe994f70986ea84b0d08a0e795da",
+  "sizeBytes": 5486247,
+  "sha256": "20bf0e23a75a20ba7ede9ed9bffccbea575070769ce021f25a086942affb4483",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "'self' sha256×6",
+      "script-src": "'self' sha256×7",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "manifest-src": "'self'",
